@@ -1,0 +1,26 @@
+# Core FastAPI
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic-settings==2.10.1
+
+# File handling
+python-multipart==0.0.6
+
+# PDF and Image processing
+pdf2image==1.17.0
+pytesseract==0.3.10
+Pillow>=10.0.0
+
+# HTTP requests
+requests==2.31.0
+
+# PostgreSQL for RAG
+asyncpg==0.29.0
+psycopg2-binary==2.9.7
+
+# Embeddings and ML
+sentence-transformers==2.2.2
+numpy>=1.24.0
+
+# For better async support
+aiofiles==23.2.1
